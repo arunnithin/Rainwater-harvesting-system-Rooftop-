@@ -1,0 +1,79 @@
+.home {
+  padding: 60px 80px;
+  background-color: #f1f8f4;
+  min-height: 70vh;
+  padding-left: 20;
+  height: auto;
+}
+
+.home-intro{
+  margin-bottom: 40px;
+  font-size: 30px;
+  font-weight: 600;
+  margin-left: 20px;
+}
+
+.home-description{
+
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.home-description {
+  max-width: 850px;
+  font-size: 16px;
+  line-height: 1.7;
+  color: #2f3e34;
+}
+
+/* Cards Section */
+.home-cards {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+  flex-wrap: wrap;
+}
+
+/* Individual Card */
+.card {
+  padding-left: 25px;
+  background: #ffffff;
+  padding: 25px;
+  border-left: 6px solid #2e7d32;
+  width: 280px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  box-shadow: 0 4px 10px rgba(46, 125, 50, 0.15);
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(46, 125, 50, 0.25);
+}
+
+.card h3 {
+  color: #2e7d32;
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 14.5px;
+  color: #4a5d50;
+  line-height: 1.6;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .home {
+    padding: 40px 20px;
+  }
+
+  .home-cards {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
